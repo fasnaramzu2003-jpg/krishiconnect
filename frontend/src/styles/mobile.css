@@ -39,6 +39,6 @@ main h2 a:hover, main h3 a:hover { color: #14502f; }
   header.navbar .nav-links span { white-space: nowrap; word-break: normal; overflow-wrap: normal; }
 }
 
-
-main a, main a:visited { color: #1f6b45; }
-main a:hover, main a:focus { color: #14502f; }
+main a:not([class]), main a:not([class]):visited { color: #1f6b45; }
+main a:not([class]):hover { color: #14502f; }
+.hero a, .hero a:visited { color: #fff; }
