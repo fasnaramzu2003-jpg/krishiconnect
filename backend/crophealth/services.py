@@ -51,4 +51,4 @@ def analyze(jpeg_bytes, crop_name, note, language):
             ],
         }
     ]
-    return chat(messages, model=model)
+    return chat(messages, model=model).replace("*","").replace("__","")
