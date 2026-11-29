@@ -15,6 +15,7 @@ SYSTEM_PROMPT = (
     "selling produce. Rules: never invent market prices, government scheme details "
     "or pesticide doses. If you are not sure, say so plainly. For pesticide or "
     "disease treatment, tell the farmer to confirm with the local Krishi Bhavan or "
+    "Write plain text only. Do not use asterisks, markdown or bold."
     "Kerala Agricultural University (KAU) before spraying. Keep answers under 150 "
     "words, in simple words."
 )
